@@ -1,0 +1,13 @@
+# 图片来源（Wikimedia Commons）
+- p1 Bamboo forest near by Eryanping Trail — 阿道 — CC BY-SA 4.0
+- p2 Wugong Mountains, 17 June 2018, Picture4 — Huangdan2060 — CC0
+- p3 Wugongshan jisi yizhi 8384 — Doctoroftcm — CC BY-SA 3.0
+- p4 Sea of Clouds at the Summit of Mount Pulag — MikelleBandin — CC BY-SA 4.0
+- p5 Wugongshan 8350 — Doctoroftcm — CC BY-SA 3.0
+- p6 Camping above the clouds — Paxson Woelber — CC BY-SA 4.0
+- p7 Wugong Mountains, 17 June 2018, Picture8 — Huangdan2060 — CC0
+- p8 Morning Greeting at Mount Pulag — Voltairecruzjr — CC0
+- p9 Hikers watching sunrise at Mount Pulag — CarolynCapillo — CC BY-SA 4.0
+- p10 WUGONGSHAN — Tiangong83 (Chinese Wikipedia) — CC BY-SA 3.0
+- p11 Sunrise in Mt. Pulag — Kalithecat00 — CC BY-SA 4.0
+- p12 Fansipan summit spiritual complex bare tree sea of clouds — Vivu Vietnam — CC BY-SA 4.0

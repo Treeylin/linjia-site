@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>林嘉 · AI 产品经理</title>
+<meta name="description" content="林嘉，AI 产品经理，7 年产品相关工作经验。做 AI Agent 与企业级产品。">
+<meta name="theme-color" content="#0a1022">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i class="bg__a"></i><i class="bg__b"></i><i class="bg__c"></i><i class="bg__d"></i><i class="bg__stars"></i><i class="bg__grid"></i><i class="bg__vig"></i></div>
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+<header class="nav" id="top">
+  <div class="nav__inner">
+    <a class="brand" href="#top" aria-label="林嘉，回到顶部"><span class="brand__mark">林</span><span class="brand__name">林嘉</span></a>
+    <nav class="nav__links" aria-label="主导航">
+      <a href="#work">作品</a>
+      <a href="#career">简历</a>
+      <a href="#more">更多项目</a>
+      <a href="#library">作品库</a>
+
+    </nav>
+    <div class="nav__end">
+      <span class="nav__status"><i></i>正在 xTool 做客服 Agent</span>
+      <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="sheetMenu" aria-label="打开菜单"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="sheet-menu" id="sheetMenu" hidden>
+  <nav aria-label="移动端导航">
+    <a href="#work"><small>01</small>作品</a>
+    <a href="#career"><small>02</small>简历</a>
+    <a href="#more"><small>03</small>更多项目</a>
+    <a href="#library"><small>04</small>作品库</a>
+
+  </nav>
+</div>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" aria-labelledby="heroTitle">
+  <canvas class="hero__canvas" id="terrain" aria-hidden="true"></canvas>
+  <div class="hero__veil" aria-hidden="true"></div>
+  <div class="wrap hero__inner">
+    <p class="hero__kicker reveal">AI 产品经理 · 7 年产品相关工作经验</p>
+    <h1 class="hero__title" id="heroTitle">
+      <span class="line"><span class="line__in">把业务规则和真实会话，</span></span>
+      <span class="line"><span class="line__in">做成<em>业务自己能维护</em>的</span></span>
+      <span class="line"><span class="line__in">AI Agent。</span></span>
+    </h1>
+    <div class="hero__foot">
+      <p class="hero__lede reveal">我是林嘉，做 AI Agent 和企业级产品：客服 Agent 平台、跨境电商售前导购、知识库、语音客服与企业数据分析。习惯从业务流程和真实会话入手，交付后用生产验证、同题复测或业务指标检验结果。</p>
+      <ul class="hero__facts reveal" aria-label="经历概览">
+        <li><b class="count" data-to="7">7</b><span>年产品相关经验</span></li>
+        <li><b class="count" data-to="31">31</b><span>个省的客服智能方案</span></li>
+        <li><b>0→1</b><span>客服 Agent 平台</span></li>
+      </ul>
+    </div>
+  </div>
+  <a class="hero__scroll" href="#work" data-cursor="向下"><span>向下浏览</span><i></i></a>
+</section>
+
+<!-- ================= WORK INDEX ================= -->
+<section class="section" id="work" aria-labelledby="workTitle">
+  <div class="wrap">
+    <header class="head">
+      <p class="label reveal">精选作品</p>
+      <h2 class="h2 reveal" id="workTitle">三个最能代表我的项目</h2>
+    </header>
+    <ol class="index">
+      <li class="reveal">
+        <a href="#faber" class="index__row" data-cursor="阅读">
+          <span class="index__n">01</span>
+          <span class="index__t">客服 Agent 平台 Faber<small>xTool · 2026 · 从 0 到 1</small></span>
+          <span class="index__k">V1.0 已上线，业务自己改口径、发布、追溯</span>
+          <span class="index__go" aria-hidden="true">↘</span>
+        </a>
+      </li>
+      <li class="reveal">
+        <a href="#telecom" class="index__row" data-cursor="阅读">
+          <span class="index__n">02</span>
+          <span class="index__t">电信集团客服智能解决方案<small>中电福富 · AI 产品经理</small></span>
+          <span class="index__k">覆盖 31 个省、13 个场景，语音导航识别准确率 70.34% → 91.23%</span>
+          <span class="index__go" aria-hidden="true">↘</span>
+        </a>
+      </li>
+      <li class="reveal">
+        <a href="#trail" class="index__row" data-cursor="阅读">
+          <span class="index__n">03</span>
+          <span class="index__t">徒步记录详情页<small>设计作品 · 2026.12</small></span>
+          <span class="index__k">轨迹、照片、手表录音按时间对齐，一键写成攻略与分享文案</span>
+          <span class="index__go" aria-hidden="true">↘</span>
+        </a>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= CASE 01 · FABER ================= -->
+<article class="case" id="faber" aria-labelledby="faberTitle">
+  <div class="wrap">
+    <header class="case__head">
+      <p class="case__no reveal">01 / 03</p>
+      <h2 class="case__title reveal" id="faberTitle">客服 Agent 平台 Faber，<br>从 0 到 1</h2>
+      <dl class="case__meta reveal">
+        <div><dt>公司</dt><dd>xTool</dd></div>
+        <div><dt>时间</dt><dd>2026.07 至今</dd></div>
+        <div><dt>角色</dt><dd>核心配置、调试与发布流程的产品设计</dd></div>
+        <div><dt>状态</dt><dd><span class="pill pill--live">V1.0 已上线</span></dd></div>
+      </dl>
+    </header>
+
+    <div class="story" data-story="faber">
+      <ol class="story__steps">
+        <li class="story__step is-active" data-step="0">
+          <p class="story__k">背景</p>
+          <h3>改一句客服口径，要排一次研发</h3>
+          <p>服务规则和客服 SOP 的变更依赖产品、研发排期。多个地区各自维护话术，重复翻译、复制引用出错，协作权限也说不清。</p>
+        </li>
+        <li class="story__step" data-step="1">
+          <p class="story__k">拆解</p>
+          <h3>把一份 SOP 拆成四种可配置的东西</h3>
+          <p>从原有客服 SOP 梳理出规则、话术、知识与工具的配置边界，每一类都能单独修改、单独生效。</p>
+        </li>
+        <li class="story__step" data-step="2">
+          <p class="story__k">设计</p>
+          <h3>配置、调试、发布，一条链路走完</h3>
+          <p>负责核心配置、调试和发布流程的产品设计，推进评审、发版与业务帮助文档。业务改完能先调试，再发布，每次发布都留记录可追溯。</p>
+        </li>
+        <li class="story__step" data-step="3">
+          <p class="story__k">上线</p>
+          <h3>V1.0 同时支撑对客与坐席两个场景</h3>
+          <p>V1.0 已上线，支持对客 Chatbot 与坐席辅助 xPilot 的运行。商城登录态核验、邮箱验证码与验证后自动续答也已发版。</p>
+        </li>
+        <li class="story__step" data-step="4">
+          <p class="story__k">扩展</p>
+          <h3>多个市场一起维护</h3>
+          <p>围绕多市场维护推进多语种、Agent 复制与协作权限，纳入 V1.3。数据洞察五个页面完成原型对齐并交接研发。</p>
+          <p class="story__note">人工查单量的变化仍待业务统计；数据洞察的完整自动分析与优化流程仍待整体验收。</p>
+        </li>
+      </ol>
+
+      <div class="story__stage" aria-hidden="true">
+        <div class="stage">
+          <div class="stage__bar"><i></i><i></i><i></i><span>Faber · 配置示意</span></div>
+          <div class="stage__body" id="faberStage">
+            <!-- step 0 -->
+            <div class="scene" data-scene="0">
+              <div class="sop">
+                <div class="sop__doc">客服 SOP<small>规则 · 话术 · 知识 · 工具混在一起</small></div>
+                <div class="sop__arrow"></div>
+                <div class="sop__queue">
+                  <span>需求单</span><span>排期</span><span>开发</span><span>上线</span>
+                </div>
+              </div>
+              <div class="markets">
+                <span>美国站</span><span>德国站</span><span>英国站</span><span>日本站</span><span>澳洲站</span>
+                <em>重复翻译 · 引用出错 · 权限不清</em>
+              </div>
+            </div>
+            <!-- step 1 -->
+            <div class="scene" data-scene="1">
+              <div class="split">
+                <div class="split__src">客服 SOP</div>
+                <div class="split__out">
+                  <div class="node"><b>规则</b><span>什么情况怎么处理</span></div>
+                  <div class="node"><b>话术</b><span>对客户怎么说</span></div>
+                  <div class="node"><b>知识</b><span>产品与政策资料</span></div>
+                  <div class="node"><b>工具</b><span>查单、核验等动作</span></div>
+                </div>
+              </div>
+            </div>
+            <!-- step 2 -->
+            <div class="scene" data-scene="2">
+              <div class="pipe">
+                <div class="pipe__s"><b>配置</b><span>业务自己改</span></div>
+                <div class="pipe__s"><b>调试</b><span>先试再发</span></div>
+                <div class="pipe__s"><b>发布</b><span>一键生效</span></div>
+                <div class="pipe__s"><b>追溯</b><span>每次都有记录</span></div>
+              </div>
+              <div class="log">
+                <div><span class="log__t">发布记录</span></div>
+                <div class="log__r"><i></i>修改退换货口径<em>已发布</em></div>
+                <div class="log__r"><i></i>新增查单工具调用规则<em>已发布</em></div>
+                <div class="log__r"><i class="o"></i>调整欧洲站话术<em>调试中</em></div>
+              </div>
+            </div>
+            <!-- step 3 -->
+            <div class="scene" data-scene="3">
+              <div class="run">
+                <div class="run__core">Agent<small>同一套配置</small></div>
+                <div class="run__out">
+                  <div class="run__c"><b>对客 Chatbot</b><span>直接回答客户</span></div>
+                  <div class="run__c"><b>坐席辅助 xPilot</b><span>辅助人工坐席</span></div>
+                </div>
+              </div>
+              <div class="chips"><span>商城登录态核验</span><span>邮箱验证码</span><span>验证后自动续答</span><em>已发版</em></div>
+            </div>
+            <!-- step 4 -->
+            <div class="scene" data-scene="4">
+              <div class="v13">
+                <div class="v13__h">V1.3</div>
+                <div class="v13__g"><span>多语种</span><span>Agent 复制</span><span>协作权限</span></div>
+              </div>
+              <div class="insight">
+                <div class="insight__h">数据洞察 · 五个页面已交接研发</div>
+                <div class="insight__g"><span>客户需求</span><span>转人工</span><span>客户反馈</span><span>会话明细</span><span>自助排障</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="stage__dots" id="faberDots"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <p class="stage__cap">示意图，按材料中的配置结构绘制，非产品截图。</p>
+      </div>
+    </div>
+
+    <div class="result reveal">
+      <div class="result__i"><b>V1.0</b><span>已上线，对客 Chatbot 与坐席辅助 xPilot 两个运行场景</span></div>
+      <div class="result__i"><b>自维护</b><span>业务自行修改服务口径、发布并追溯记录</span></div>
+      <div class="result__i"><b>V1.3</b><span>多语种、Agent 复制与协作权限</span></div>
+      <div class="result__i"><b>5 页</b><span>数据洞察原型完成对齐并交接研发</span></div>
+    </div>
+  </div>
+</article>
+
+<!-- ================= CASE 02 · TELECOM ================= -->
+<article class="case" id="telecom" aria-labelledby="telTitle">
+  <div class="wrap">
+    <header class="case__head">
+      <p class="case__no reveal">02 / 03</p>
+      <h2 class="case__title reveal" id="telTitle">电信集团客服<br>智能解决方案</h2>
+      <dl class="case__meta reveal">
+        <div><dt>公司</dt><dd>中电福富有限公司</dd></div>
+
+        <div><dt>角色</dt><dd>AI 产品经理，主导电信集团 AI 客服系统建设</dd></div>
+        <div><dt>来源</dt><dd><span class="pill">数字来自简历记录</span></dd></div>
+      </dl>
+    </header>
+
+    <div class="tel">
+      <div class="tel__intro reveal">
+        <p class="big-p">各省客服系统分散建设，话务分析、报告和服务交互里有大量重复的人工操作。我按三个目标规划场景，推动集团和省侧复用同一套数据与算力能力。</p>
+      </div>
+
+      <div class="goals reveal">
+        <div class="goals__tabs" role="tablist" aria-label="规划目标">
+          <button role="tab" type="button" aria-selected="true" data-goal="0">业务人员效率</button>
+          <button role="tab" type="button" aria-selected="false" data-goal="1">用户体验</button>
+          <button role="tab" type="button" aria-selected="false" data-goal="2">集团集约化</button>
+        </div>
+        <div class="goals__panel" id="goalPanel" aria-live="polite"></div>
+      </div>
+
+      <div class="tel__grid">
+        <div class="metric metric--wide reveal">
+          <p class="metric__k">覆盖范围</p>
+          <div class="provinces" id="provinces" aria-label="31 个省"></div>
+          <div class="metric__row">
+            <div><b class="count" data-to="31">31</b><span>个省</span></div>
+            <div><b><span class="count" data-to="10">10</span> 万+</b><span>业务人员</span></div>
+            <div><b class="count" data-to="13">13</b><span>个场景落地</span></div>
+          </div>
+        </div>
+        <div class="metric reveal">
+          <p class="metric__k">智能语音导航 · 识别准确率</p>
+          <div class="gauge" data-from="70.34" data-to="91.23">
+            <svg viewBox="0 0 200 110" aria-hidden="true"><defs><linearGradient id="gaugeGrad" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#8fb8ff"/><stop offset="1" stop-color="#f4b07a"/></linearGradient></defs><path class="gauge__bg" d="M15 100 A85 85 0 0 1 185 100"/><path class="gauge__fg" d="M15 100 A85 85 0 0 1 185 100" pathLength="100"/></svg>
+            <div class="gauge__v"><b id="gaugeVal">91.23</b><small>%</small></div>
+          </div>
+          <p class="metric__from">此前 70.34%，限语音导航场景</p>
+        </div>
+        <div class="metric reveal">
+          <p class="metric__k">报告生成 · 耗时</p>
+          <div class="race">
+            <div class="race__r"><span>之前</span><i style="--w:100%"></i><em>约半天</em></div>
+            <div class="race__r race__r--a"><span>之后</span><i style="--w:2%"></i><em>5 分钟内</em></div>
+          </div>
+          <p class="metric__from">限报告生成场景</p>
+        </div>
+      </div>
+
+      <div class="sub">
+        <div class="sub__c reveal">
+          <p class="sub__k">同一团队的延伸平台</p>
+          <h3>AI 态势感知</h3>
+          <p>围绕客户原声设计异动监控、态势分析、预警督办，推动集团与省侧 10 余个生产系统数据接入。</p>
+          <div class="sub__n"><div><b>约 3 万条</b><span>日均处理语音数据</span></div><div><b>0.5–2 小时</b><span>问题处理时效，此前 2–3 天</span></div></div>
+        </div>
+        <div class="sub__c reveal">
+          <p class="sub__k">同一团队的延伸平台</p>
+          <h3>智能体开发平台</h3>
+          <p>让业务人员低代码搭 Agent：工作流编排、提示词编写与优化、工具创建和调用、知识库、系统嵌入。通过态势感知场景完成市场验证。</p>
+          <div class="sub__n"><div><b>5 家</b><span>国企单位进行项目对接</span></div></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</article>
+
+<!-- ================= CASE 03 · TRAIL ================= -->
+<article class="case" id="trail" aria-labelledby="trailTitle">
+  <div class="wrap">
+    <header class="case__head">
+      <p class="case__no reveal">03 / 03</p>
+      <h2 class="case__title reveal" id="trailTitle">徒步记录详情页</h2>
+      <dl class="case__meta reveal">
+        <div><dt>类型</dt><dd>运动 App 页面设计与 PRD</dd></div>
+        <div><dt>时间</dt><dd>2026.12</dd></div>
+        <div><dt>交付</dt><dd>可交互原型 · 设计说明 · 匹配流程图</dd></div>
+        <div><dt>体验</dt><dd><button class="link-btn" type="button" data-open-work="trail-record">打开可交互原型 →</button></dd></div>
+      </dl>
+    </header>
+
+    <figure class="shot shot--hero reveal" data-cursor="放大">
+      <img src="assets/img/trail/overview.jpg" alt="徒步记录详情页四个画面：轨迹与时间轴、地图展开、AI 路线攻略、分享长图" loading="lazy" width="1900" height="1332" data-zoom>
+      <figcaption>四个核心画面。页面数据为示例数据。</figcaption>
+    </figure>
+
+    <div class="trail-q reveal">
+      <p class="big-p">一条徒步记录里，轨迹、照片、手表录音是三份分开的数据。用户回头看时，想知道的是“这张照片是在哪拍的、当时在想什么”。这个页面把三者按时间对齐，再一键写成攻略和分享文案。</p>
+    </div>
+
+    <section class="dirs" aria-label="设计方向">
+      <div class="dirs__head reveal">
+        <h3 class="h3">先出三个方向，再收敛</h3>
+        <p>三个方向各做一版初稿对比。最后采用 B 的“地图 + 手帐”结构，地图从 3D 地形改为更好读的二维轨迹地图。</p>
+      </div>
+      <div class="rail-ctl"><button class="icon-btn" type="button" id="railPrev" aria-label="上一个方向">←</button><button class="icon-btn" type="button" id="railNext" aria-label="下一个方向">→</button></div>
+      <div class="dirs__rail" id="dirRail" data-cursor="拖动">
+        <figure class="dir"><img src="assets/img/trail/dir-1.jpg" alt="方向 A 海拔即时间轴" loading="lazy" data-zoom><figcaption><b>A · 海拔即时间轴</b><span>拖动海拔剖面，3D 轨迹上的光点跟着走</span></figcaption></figure>
+        <figure class="dir dir--pick"><img src="assets/img/trail/dir-2.jpg" alt="方向 B 山行手帐" loading="lazy" data-zoom><figcaption><b>B · 山行手帐 <em>采用</em></b><span>地图与文字并置，滚动文字，地图位置同步移动</span></figcaption></figure>
+        <figure class="dir"><img src="assets/img/trail/dir-3.jpg" alt="方向 C 照片先行" loading="lazy" data-zoom><figcaption><b>C · 照片先行</b><span>全屏照片，小地图退到配角</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="match" aria-label="照片与手表录音匹配">
+      <div class="match__text">
+        <h3 class="h3 reveal">照片怎么落到轨迹上</h3>
+        <ol class="match__steps">
+          <li class="reveal"><b>录音同步与转写</b><span>手表上录的语音随运动记录同步，转写成文字，按录音时间放到轨迹最近的点上。</span></li>
+          <li class="reveal"><b>选择照片</b><span>相册只列运动当天的照片，默认全选。运动前、运动后、没有拍摄时间的照片分别标出。</span></li>
+          <li class="reveal"><b>三方匹配</b><span>照片、录音、轨迹放在同一条时间线上比对，前后 10 分钟内的合并成一个瞬间；相机时间不准可以整体校准。</span></li>
+        </ol>
+        <div class="tenmin reveal" aria-label="10 分钟合并规则示意">
+          <div class="tenmin__line">
+            <i class="rec" style="--x:22%"></i><i class="pho" style="--x:27%"></i><i class="pho" style="--x:30%"></i>
+            <i class="rec" style="--x:58%"></i><i class="pho" style="--x:80%"></i>
+            <span class="win" style="--x:22%;--w:12%"></span><span class="win" style="--x:58%;--w:4%"></span><span class="win win--o" style="--x:80%;--w:4%"></span>
+          </div>
+          <div class="tenmin__lg"><span><i class="rec"></i>录音</span><span><i class="pho"></i>照片</span><span>框内合并为一个瞬间</span></div>
+        </div>
+      </div>
+      <figure class="phone reveal" data-cursor="放大">
+        <img src="assets/img/trail/match-result.jpg" alt="匹配结果页：11 张照片、6 条录音合并为 10 个瞬间，轨迹、照片、录音三条时间线对齐" loading="lazy" width="1100" height="1080" data-zoom>
+      </figure>
+    </section>
+
+    <div class="gallery reveal" aria-label="更多画面">
+      <figure data-cursor="放大"><img src="assets/img/trail/flow-upload.jpg" alt="上传与匹配流程" loading="lazy" data-zoom><figcaption>上传与匹配流程</figcaption></figure>
+      <figure data-cursor="放大"><img src="assets/img/trail/flow-single.jpg" alt="单机流程" loading="lazy" data-zoom><figcaption>单机流程步骤</figcaption></figure>
+      <figure data-cursor="放大"><img src="assets/img/trail/overview-match.jpg" alt="含照片录音匹配的完整画面" loading="lazy" data-zoom><figcaption>含照片与录音匹配的完整画面</figcaption></figure>
+    </div>
+
+    <div class="cta-band reveal">
+      <p>原型可以直接操作：拖动地图、滚动时间轴、生成文案。</p>
+      <button class="btn btn--light magnetic" type="button" data-open-work="trail-record">打开可交互原型</button>
+    </div>
+  </div>
+</article>
+
+<!-- ================= CAREER ================= -->
+<section class="section" id="career" aria-labelledby="careerTitle">
+  <div class="wrap">
+    <header class="head">
+      <p class="label reveal">经历</p>
+      <h2 class="h2 reveal" id="careerTitle">7 年，五段经历</h2>
+    </header>
+    <ol class="jobs">
+      <li class="job reveal">
+        <button class="job__row" type="button" aria-expanded="false">
+          <span class="job__when">2026.07 — 至今</span>
+          <span class="job__co">xTool</span>
+          <span class="job__role">AI 产品</span>
+          <span class="job__plus" aria-hidden="true"></span>
+        </button>
+        <div class="job__more"><div><p>参与 Faber 客服 Agent 平台建设，负责核心配置、调试与发布流程的产品设计，推进业务自维护、多站点导购和评测。2026 年 10 月接手知识库相关工作，推进售前产品参数库整合与检索需求洞察改版。</p><p class="job__links"><a href="#faber">Faber 平台</a><a href="#more">售前导购 Agent</a><a href="#more">知识库整合</a></p></div></div>
+      </li>
+      <li class="job reveal">
+        <button class="job__row" type="button" aria-expanded="false">
+          <span class="job__when" aria-hidden="true"></span>
+          <span class="job__co">小青菜（福州）科技有限公司</span>
+          <span class="job__role">总经理</span>
+          <span class="job__plus" aria-hidden="true"></span>
+        </button>
+        <div class="job__more"><div><p>主导跨境电商项目，负责覆盖产品生命周期的软件管理平台，从需求设计跟进到上线，同时推进业务模式优化和后端支撑体系建设。</p></div></div>
+      </li>
+      <li class="job reveal">
+        <button class="job__row" type="button" aria-expanded="false">
+          <span class="job__when" aria-hidden="true"></span>
+          <span class="job__co">中电福富有限公司</span>
+          <span class="job__role">AI 产品经理</span>
+          <span class="job__plus" aria-hidden="true"></span>
+        </button>
+        <div class="job__more"><div><p>主导电信集团 AI 客服系统建设，涉及客服智能解决方案、AI 态势感知与智能体开发平台，覆盖语音导航、话务小结、报告生成和坐席辅助等 13 个场景。</p><p class="job__links"><a href="#telecom">客服智能解决方案</a></p></div></div>
+      </li>
+      <li class="job reveal">
+        <button class="job__row" type="button" aria-expanded="false">
+          <span class="job__when">2021.11 — 2023.07</span>
+          <span class="job__co">福建新意科技有限公司</span>
+          <span class="job__role">产品经理</span>
+          <span class="job__plus" aria-hidden="true"></span>
+        </button>
+        <div class="job__more"><div><p>负责证券账户业务线和柜面业务数字化运营平台，涉及业务受理、审批、账户中心和合规风控。</p><p class="job__links"><a href="#more">柜面数字化运营平台</a></p></div></div>
+      </li>
+      <li class="job reveal">
+        <button class="job__row" type="button" aria-expanded="false">
+          <span class="job__when">2019.07 — 2021.10</span>
+          <span class="job__co">网宿科技股份有限公司</span>
+          <span class="job__role">产品经理</span>
+          <span class="job__plus" aria-hidden="true"></span>
+        </button>
+        <div class="job__more"><div><p>负责数字化流量运营系统，涉及网络流量分析、流量分层、数据量化和运营策略，支持网络链路优化与带宽成本管理。</p></div></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= MORE PROJECTS ================= -->
+<section class="section" id="more" aria-labelledby="moreTitle">
+  <div class="wrap">
+    <header class="head">
+      <p class="label reveal">更多项目</p>
+      <h2 class="h2 reveal" id="moreTitle">其他做过的事</h2>
+    </header>
+    <div class="cards">
+      <article class="card reveal" data-tilt>
+        <p class="card__org">xTool · 2026</p>
+        <h3>跨境电商售前导购 Agent</h3>
+        <p>从 67,506 条有效历史会话中梳理出 12,069 条购机决策会话，按客户所处的决策阶段设计导购流程：何时追问材料与工艺、何时查机型参数、何时推荐。</p>
+        <div class="bars" aria-label="67,506 条会话中 12,069 条为购机决策会话">
+          <div><i style="--w:100%"></i><span>67,506 有效会话</span></div>
+          <div class="a"><i style="--w:17.88%"></i><span>12,069 购机决策</span></div>
+        </div>
+        <ul class="card__facts"><li>德国站先上线，2026.11.19 发布到英国、欧洲、澳大利亚、日本</li><li>德、美站 50 个会话、75 轮同题对照；扩大评估覆盖 2,056 个选机轮次</li><li>首选机型质量变化对样本窗口敏感，暂未得出稳定提升的结论</li></ul>
+      </article>
+      <article class="card reveal" data-tilt>
+        <p class="card__org">xTool · 2026.10 起</p>
+        <h3>知识库与售前产品参数整合</h3>
+        <p>接手知识库后推动参数资料迁入统一售前知识库，逐篇核对文章、索引、Agent 引用和权限，并定义检索需求洞察的口径。</p>
+        <div class="dots18" aria-label="18 个消费端生产检索验证全部通过"></div>
+        <ul class="card__facts"><li>14 篇产品知识迁移、发布并完成索引</li><li>18 个消费端的生产检索验证全部通过</li><li>错答回查修订两篇知识：一项复测 3/3 答对，一项 0/3 未通过验收</li></ul>
+      </article>
+      <article class="card reveal" data-tilt>
+        <p class="card__org">福建新意 · 2021–2023</p>
+        <h3>证券柜面业务数字化运营平台</h3>
+        <p>设计业务受理与审批、集中账户管理、合规质检和风控能力，让多渠道柜面业务一站式办理。</p>
+        <ul class="card__facts"><li>平台承载 1,000 万用户数据</li><li>客户受理从半天缩短到半小时</li><li>审批日处理量从 500 余笔到 1,000 余笔；合规问题通报率下降 95%</li></ul>
+        <p class="card__src">数字来自简历记录</p>
+      </article>
+      <article class="card reveal" data-tilt>
+        <p class="card__org">网宿科技 · 2019–2021</p>
+        <h3>数字化流量运营系统</h3>
+        <p>网络流量分析、流量分层、数据量化和运营策略，支持网络链路优化与带宽成本管理。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LIBRARY ================= -->
+<section class="section" id="library" aria-labelledby="libTitle">
+  <div class="wrap">
+    <header class="head head--split">
+      <div>
+        <p class="label reveal">作品库</p>
+        <h2 class="h2 reveal" id="libTitle">点开就能看的作品</h2>
+      </div>
+      <div class="lib__ctrl reveal">
+        <div class="seg" role="group" aria-label="筛选作品" id="libFilter">
+          <button type="button" class="on" data-f="all" aria-pressed="true">全部</button>
+          <button type="button" data-f="html" aria-pressed="false">交互原型</button>
+          <button type="button" data-f="link" aria-pressed="false">链接</button>
+          <button type="button" data-f="image" aria-pressed="false">图片</button>
+        </div>
+      </div>
+    </header>
+    <div class="lib" id="lib"></div>
+  </div>
+</section>
+
+<!-- ================= BACKGROUND + CONTACT ================= -->
+<section class="section section--tight" id="about" aria-labelledby="aboutTitle">
+  <div class="wrap about">
+    <h2 class="label" id="aboutTitle">教育与工具</h2>
+    <dl class="about__g">
+      <div><dt>福州大学</dt><dd>硕士 · 物理与信息工程 · 2016–2019</dd></div>
+      <div><dt>潍坊学院</dt><dd>本科 · 电子与信息工程 · 2012–2016</dd></div>
+      <div><dt>工具</dt><dd>Axure · Figma · Dify · Coze · Claude Code · Codex</dd></div>
+      <div><dt>证书</dt><dd>CAIE 人工智能工程师 · 大学英语六级 · 计算机二级</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer class="wrap foot"><span>© 2026 林嘉</span><span>成果状态截至 2026.12.07</span><a href="#top">回到顶部 ↑</a></footer>
+</main>
+
+<!-- ================= VIEWER ================= -->
+<dialog class="viewer" id="viewer" aria-labelledby="viewerTitle">
+  <div class="viewer__bar">
+    <div class="viewer__t"><span class="viewer__type" id="viewerType"></span><b id="viewerTitle"></b></div>
+    <div class="viewer__act">
+      <div class="seg seg--sm" role="group" aria-label="预览尺寸" id="viewerSize">
+        <button type="button" class="on" data-size="full" aria-pressed="true">桌面</button>
+        <button type="button" data-size="phone" aria-pressed="false">手机</button>
+      </div>
+      <a class="icon-btn" id="viewerOpen" href="#" target="_blank" rel="noopener" aria-label="新窗口打开" title="新窗口打开">↗</a>
+      <button class="icon-btn" type="button" id="viewerClose" aria-label="关闭">✕</button>
+    </div>
+  </div>
+  <div class="viewer__body" id="viewerBody"></div>
+  <p class="viewer__note" id="viewerNote"></p>
+</dialog>
+
+<!-- image lightbox -->
+<dialog class="zoom" id="zoom" aria-label="查看大图"><img id="zoomImg" alt=""><button class="icon-btn" type="button" id="zoomPrev" aria-label="上一张">←</button><button class="icon-btn" type="button" id="zoomNext" aria-label="下一张">→</button><button class="icon-btn" type="button" id="zoomClose" aria-label="关闭">✕</button><p class="zoom__cap" id="zoomCap"></p></dialog>
+
+<div class="cursor" id="cursor" aria-hidden="true"><span id="cursorLabel"></span></div>
+
+<script src="assets/js/works.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
