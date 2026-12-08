@@ -315,7 +315,7 @@
       <dl class="case__meta reveal">
         <div><dt>类型</dt><dd>运动 App 页面设计与 PRD</dd></div>
         <div><dt>时间</dt><dd>2026.12</dd></div>
-        <div><dt>交付</dt><dd>可交互原型 · 设计说明 · 匹配流程图</dd></div>
+        <div><dt>交付</dt><dd>可交互原型 · 设计说明</dd></div>
         <div><dt>体验</dt><dd><button class="link-btn" type="button" data-open-work="trail-record">打开可交互原型 →</button></dd></div>
       </dl>
     </header>
@@ -326,48 +326,14 @@
     </figure>
 
     <div class="trail-q reveal">
-      <p class="big-p">一条徒步记录里，轨迹、照片、手表录音是三份分开的数据。用户回头看时，想知道的是“这张照片是在哪拍的、当时在想什么”。这个页面把三者按时间对齐，再一键写成攻略和分享文案。</p>
-    </div>
-
-    <section class="dirs" aria-label="设计方向">
-      <div class="dirs__head reveal">
-        <h3 class="h3">先出三个方向，再收敛</h3>
-        <p>三个方向各做一版初稿对比。最后采用 B 的“地图 + 手帐”结构，地图从 3D 地形改为更好读的二维轨迹地图。</p>
+      <div>
+        <h3 class="h3">痛点</h3>
+        <p class="big-p">徒步结束后，路线在运动记录里，照片在手机相册里，录音在手表里。想回顾某个瞬间，得来回翻找，才能对上照片拍在哪、当时说了什么。想把这趟徒步整理成攻略或分享给朋友，还得再挑图、写文案。</p>
       </div>
-      <div class="rail-ctl"><button class="icon-btn" type="button" id="railPrev" aria-label="上一个方向">←</button><button class="icon-btn" type="button" id="railNext" aria-label="下一个方向">→</button></div>
-      <div class="dirs__rail" id="dirRail" data-cursor="拖动">
-        <figure class="dir"><img src="assets/img/trail/dir-1.jpg" alt="方向 A 海拔即时间轴" loading="lazy" data-zoom><figcaption><b>A · 海拔即时间轴</b><span>拖动海拔剖面，3D 轨迹上的光点跟着走</span></figcaption></figure>
-        <figure class="dir dir--pick"><img src="assets/img/trail/dir-2.jpg" alt="方向 B 山行手帐" loading="lazy" data-zoom><figcaption><b>B · 山行手帐 <em>采用</em></b><span>地图与文字并置，滚动文字，地图位置同步移动</span></figcaption></figure>
-        <figure class="dir"><img src="assets/img/trail/dir-3.jpg" alt="方向 C 照片先行" loading="lazy" data-zoom><figcaption><b>C · 照片先行</b><span>全屏照片，小地图退到配角</span></figcaption></figure>
+      <div>
+        <h3 class="h3">方案</h3>
+        <p class="big-p">把轨迹、照片和手表录音按时间串成一条时间轴。点开一个瞬间，就能看到它在地图上的位置、当时拍的照片和录下的话。还可以用 AI 把这些素材整理成路线攻略或分享文案。</p>
       </div>
-    </section>
-
-    <section class="match" aria-label="照片与手表录音匹配">
-      <div class="match__text">
-        <h3 class="h3 reveal">照片怎么落到轨迹上</h3>
-        <ol class="match__steps">
-          <li class="reveal"><b>录音同步与转写</b><span>手表上录的语音随运动记录同步，转写成文字，按录音时间放到轨迹最近的点上。</span></li>
-          <li class="reveal"><b>选择照片</b><span>相册只列运动当天的照片，默认全选。运动前、运动后、没有拍摄时间的照片分别标出。</span></li>
-          <li class="reveal"><b>三方匹配</b><span>照片、录音、轨迹放在同一条时间线上比对，前后 10 分钟内的合并成一个瞬间；相机时间不准可以整体校准。</span></li>
-        </ol>
-        <div class="tenmin reveal" aria-label="10 分钟合并规则示意">
-          <div class="tenmin__line">
-            <i class="rec" style="--x:22%"></i><i class="pho" style="--x:27%"></i><i class="pho" style="--x:30%"></i>
-            <i class="rec" style="--x:58%"></i><i class="pho" style="--x:80%"></i>
-            <span class="win" style="--x:22%;--w:12%"></span><span class="win" style="--x:58%;--w:4%"></span><span class="win win--o" style="--x:80%;--w:4%"></span>
-          </div>
-          <div class="tenmin__lg"><span><i class="rec"></i>录音</span><span><i class="pho"></i>照片</span><span>框内合并为一个瞬间</span></div>
-        </div>
-      </div>
-      <figure class="phone reveal" data-cursor="放大">
-        <img src="assets/img/trail/match-result.jpg" alt="匹配结果页：11 张照片、6 条录音合并为 10 个瞬间，轨迹、照片、录音三条时间线对齐" loading="lazy" width="1100" height="1080" data-zoom>
-      </figure>
-    </section>
-
-    <div class="gallery reveal" aria-label="更多画面">
-      <figure data-cursor="放大"><img src="assets/img/trail/flow-upload.jpg" alt="上传与匹配流程" loading="lazy" data-zoom><figcaption>上传与匹配流程</figcaption></figure>
-      <figure data-cursor="放大"><img src="assets/img/trail/flow-single.jpg" alt="单机流程" loading="lazy" data-zoom><figcaption>单机流程步骤</figcaption></figure>
-      <figure data-cursor="放大"><img src="assets/img/trail/overview-match.jpg" alt="含照片录音匹配的完整画面" loading="lazy" data-zoom><figcaption>含照片与录音匹配的完整画面</figcaption></figure>
     </div>
 
     <div class="cta-band reveal">
