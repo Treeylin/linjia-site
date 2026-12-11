@@ -285,6 +285,9 @@
       return filter === "all" || w.type === filter;
     }).map(function (w) {
       var cover = w.cover ? '<img src="' + esc(w.cover) + '" alt="" loading="lazy">' : '<span class="work__ph">' + esc((w.title || "").slice(0, 1)) + "</span>";
+      if (w.type === "html") {
+        return '<a class="work" href="' + esc(w.src) + '" target="_blank" rel="noopener"><div class="work__cover">' + cover + '<span class="work__badge">' + TYPE[w.type] + '</span></div><div class="work__b"><b>' + esc(w.title) + '</b><span>' + esc(w.desc || "") + '</span><em>查看原型 ↗</em></div></a>';
+      }
       return '<button type="button" class="work" data-open-work="' + esc(w.id) + '" data-cursor="查看"><div class="work__cover">' + cover + '<span class="work__badge">' + TYPE[w.type] + '</span></div><div class="work__b"><b>' + esc(w.title) + "</b><span>" + esc(w.desc || "") + "</span><em>在页面内打开 →</em></div></button>";
     }).join("");
   }
@@ -305,6 +308,7 @@
   function openWork(id, push) {
     var w = works.find(function (item) { return item.id === id; });
     if (!w) return;
+    if (w.type === "html") { location.replace(w.src); return; }
     vTitle.textContent = w.title; vType.textContent = TYPE[w.type];
     vOpen.href = w.src;
     vBody.innerHTML = "";
