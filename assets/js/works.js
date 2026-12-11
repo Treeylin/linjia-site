@@ -18,7 +18,7 @@ window.WORKS = [
     type: "html",
     title: "徒步记录详情页 · 可交互原型",
     desc: "拖动地图、滚动时间轴、生成 AI 文案，都可以直接操作。",
-    src: "works/trail-record/index.html",
+    src: "https://my.feishu.cn/page/Lo7CmtCW4dIR8naq5ogcDDGBnch",
     cover: "assets/img/trail/overview.jpg",
     size: "phone",
     note: "交互原型使用示例数据。照片来自 Wikimedia Commons，署名见原型目录内的 CREDITS.md。"
